@@ -1,0 +1,28 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.g.dart
+
+# Credenciales — NUNCA subir esto
+lib/supabase_config.dart
+lib/firebase_options.dart
+google-services.json
+
+# Android
+android/.gradle/
+android/local.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Supabase local
+supabase/.temp/
+acp-bines.json
